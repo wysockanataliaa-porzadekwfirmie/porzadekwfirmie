@@ -10,14 +10,13 @@
 <meta property="og:description" content="Firma działa. Ale działa na Tobie. Bezpłatna rozmowa 30 minut.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{--krem:#FAF5EE;--zielen:#22704D;--braz:#42302e;--fiolet:#6b47a8;--jfiolet:#b896e8;--piasek:#e9d9b8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--krem);color:var(--braz);font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.5}
+body{margin:0;background:var(--krem);color:var(--braz);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:19px;line-height:1.5}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
@@ -252,13 +251,24 @@ html,body{overflow-x:clip}
 .green .sub{color:var(--krem)}
 .nav-links a{font-size:14px}
 @media (max-width:820px){.about{grid-template-columns:1fr;gap:28px}.about .portrait{max-width:300px}.contact{grid-template-columns:1fr}.sec2{padding:64px 0}}
+/* czcionka: DM Sans */
+body{font-size:17.5px;line-height:1.6}
+h1,h2,h3{letter-spacing:-.02em;font-weight:700}
+h1{line-height:1.05}
+h1 em{font-weight:400}
+.q blockquote{font-size:19px;line-height:1.4}
+.hero p,.hero.small p.lead,.lead2{font-size:19px}
+.cta p{font-size:19px}
+nav a.mono{font-size:14px;letter-spacing:.02em}
+.field label{font-size:18px}.field input,textarea{font-size:19px}
+.facts{font-size:17px}
 </style>
 
 <style>
 :root{--krem:#FAF5EE;--zielen:#22704D;--braz:#42302e;--fiolet:#6b47a8;--jfiolet:#b896e8;--piasek:#e9d9b8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--krem);color:var(--braz);font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.5}
+body{margin:0;background:var(--krem);color:var(--braz);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:19px;line-height:1.5}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
@@ -528,7 +538,7 @@ html,body{overflow-x:clip}
       <figure class="portrait reveal" style="margin:0"><img src="natalia.jpg" alt="Natalia, porządek w firmie" width="960" height="1200" loading="lazy" onerror="this.parentNode.remove()"></figure>
       <div class="reveal">
         <p>Cześć, jestem Natalia. Od 11 lat pracuję jako analityczka danych, więc Excel i liczby to mój codzienny język. Tę analityczną głowę przeniosłam na CRM-y, uszczelnianie lejków i procesów oraz back office. Na co dzień wspieram zarząd w sprawach operacyjnych, żeby mógł swój czas przeznaczyć właściwie: na rozwój firmy.</p>
-        <p>Porządkuję w małych firmach to, co dzieje się między „zapisał się” a „kupił”. Najpierw rozpisuję proces krok po kroku, potem naprawiam to, co się psuje, i zostawiam dokumentację, żebyś nie był(a) ode mnie zależny(a).</p>
+        <p>Porządkuję w małych firmach to, co dzieje się między „zapisał się” a „kupił”. Najpierw rozpisuję proces krok po kroku, potem naprawiam to, co się psuje, i zostawiam dokumentację, żeby firma nie była ode mnie zależna.</p>
         <div class="facts2"><span class="chip">11 lat pracy z danymi i liczbami</span><span class="chip">50+ automatyzacji w jednym audycie</span><span class="chip">Własny CRM w Google Sheets i Apps Script</span></div>
       </div>
     </div>
@@ -544,7 +554,7 @@ html,body{overflow-x:clip}
     <div class="url">calendly.com/porzadekwfirmie/30min</div>
   </div>
 </section>
-<footer><div class="wrap"><span>porządek w firmie · Gdańsk</span><span><a href="index.html" style="text-decoration:none">Start</a> · <a href="mapa-procesu.html" style="text-decoration:none">Mapa procesu</a> · <a href="polityka-prywatnosci.html" style="text-decoration:none">Prywatność</a></span></div></footer>
+<footer><div class="wrap"><span>Natalia Wysocka · porządek w firmie · Gdańsk</span><span><a href="index.html" style="text-decoration:none">Start</a> · <a href="mapa-procesu.html" style="text-decoration:none">Mapa procesu</a> · <a href="polityka-prywatnosci.html" style="text-decoration:none">Prywatność</a></span></div></footer>
 <script>(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.08});els.forEach(function(e){o.observe(e)})})();</script>
 </body>
 </html>

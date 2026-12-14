@@ -10,14 +10,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta name="description" content="Policz, ile godzin w miesiącu zjada Ci jedna powtarzalna czynność. Kalkulator i darmowa mapa procesu do pobrania.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{--krem:#FAF5EE;--zielen:#22704D;--braz:#42302e;--fiolet:#6b47a8;--jfiolet:#b896e8;--piasek:#e9d9b8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--krem);color:var(--braz);font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.5}
+body{margin:0;background:var(--krem);color:var(--braz);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:19px;line-height:1.5}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
@@ -144,7 +143,7 @@ textarea:focus{outline:none;border-color:var(--zielen);box-shadow:0 0 0 4px rgba
 @media print{
  @page{size:A4;margin:0}
  body>*:not(#druk){display:none!important}
- #druk{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:'Newsreader',Georgia,serif;color:#42302e;background:#FAF5EE;width:210mm;min-height:297mm}
+ #druk{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#42302e;background:#FAF5EE;width:210mm;min-height:297mm}
  #druk .h{background:#22704D;color:#FAF5EE;padding:14mm 16mm 10mm}
  #druk .h .l{font:10pt 'IBM Plex Mono',monospace;letter-spacing:.3em;text-transform:uppercase;opacity:.9}
  #druk h1{font-size:25pt;line-height:1.1;margin:5mm 0 0}
@@ -159,6 +158,17 @@ textarea:focus{outline:none;border-color:var(--zielen);box-shadow:0 0 0 4px rgba
  #druk .f .o{background:#22704D;padding:3mm 4mm;font:9pt 'IBM Plex Mono',monospace;margin-top:3mm}
  #druk .f a{color:#b896e8}
 }
+/* czcionka: DM Sans */
+body{font-size:17.5px;line-height:1.6}
+h1,h2,h3{letter-spacing:-.02em;font-weight:700}
+h1{line-height:1.05}
+h1 em{font-weight:400}
+.q blockquote{font-size:19px;line-height:1.4}
+.hero p,.hero.small p.lead,.lead2{font-size:19px}
+.cta p{font-size:19px}
+nav a.mono{font-size:14px;letter-spacing:.02em}
+.field label{font-size:18px}.field input,textarea{font-size:19px}
+.facts{font-size:17px}
 </style>
 </head>
 <body>
@@ -245,7 +255,7 @@ textarea:focus{outline:none;border-color:var(--zielen);box-shadow:0 0 0 4px rgba
       </div>
       <div class="hp" aria-hidden="true"><label>Nie wypełniaj<input id="www" type="text" tabindex="-1" autocomplete="off"></label></div>
       <label class="chk"><input id="zgoda" type="checkbox" required>
-        <span>Zgadzam się na wysłanie wypełnionej mapy na podany adres e-mail oraz na przekazanie jej kopii Natalii Sójce (porządek w firmie), żeby mogła odpowiedzieć na rozmowie. Dane nie służą do newslettera. <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</span></label>
+        <span>Zgadzam się na wysłanie wypełnionej mapy na podany adres e-mail oraz na przekazanie jej kopii Natalii Wysockiej (porządek w firmie), żeby mogła odpowiedzieć na rozmowie. Dane nie służą do newslettera. <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</span></label>
       <button class="btn" type="submit" id="b-send">Wyślij mi mapę</button>
       <p id="msg" role="status" aria-live="polite" class="msg"></p>
     </form>
@@ -269,7 +279,7 @@ textarea:focus{outline:none;border-color:var(--zielen);box-shadow:0 0 0 4px rgba
     <p>Bezpłatna rozmowa, 30 minut. Wychodzisz z planem, co naprawić najpierw.</p>
     <a class="btn" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Umów bezpłatną rozmowę →</a>
     <div class="url">calendly.com/porzadekwfirmie/30min</div>
-    <div class="offer">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: 50% rabatu na jedną wybraną usługę. Do wyczerpania 5 miejsc, najpóźniej do 30.06.2027.</div>
+    <div class="offer">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę 3 konkretne kroki. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za 50% ceny (rabat do 500 zł). Dla pierwszych 5 osób, najpóźniej do 31.01.2027.</div>
   </div>
 </section>
 
@@ -329,7 +339,7 @@ textarea:focus{outline:none;border-color:var(--zielen);box-shadow:0 0 0 4px rgba
       '<table>'+row("Jaki to proces?",d.proces)+row("Ile razy w tygodniu × minut",d.razy+" × "+d.minuty+" min")+row("Kto to robi i w jakich narzędziach?",d.kto)+row("Gdzie to się psuje albo ginie?",d.gdzie)+row("Co ma dziać się samo?",d.samo)+'</table></div>'+
       '<div class="f"><b style="font-size:15pt">Pokaż mi wypełnioną mapę.</b><div style="margin-top:2mm">Na bezpłatnej rozmowie 30 minut wskażę, co zautomatyzować najpierw.</div>'+
       '<div style="margin-top:2mm"><a href="https://calendly.com/porzadekwfirmie/30min">calendly.com/porzadekwfirmie/30min</a></div>'+
-      '<div class="o">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: 50% rabatu na jedną wybraną usługę. Do wyczerpania 5 miejsc, najpóźniej do 30.06.2027.</div></div>';
+      '<div class="o">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę 3 konkretne kroki. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za 50% ceny (rabat do 500 zł). Dla pierwszych 5 osób, najpóźniej do 31.01.2027.</div></div>';
   }
   $("b-pdf").addEventListener("click",function(){buildPrint();var t=document.title;document.title="Moja mapa jednego procesu";window.print();setTimeout(function(){document.title=t},500)});
   window.addEventListener("beforeprint",buildPrint);

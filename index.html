@@ -10,15 +10,14 @@
 <meta property="og:description" content="Firma działa. Ale działa na Tobie. Bezpłatna rozmowa 30 minut.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"porządek w firmie","areaServed":"PL","address":{"@type":"PostalAddress","addressLocality":"Gdańsk","addressCountry":"PL"},"description":"Wsparcie operacyjne, procesy, automatyzacje, dokumenty i rozliczenia dla małych firm."}</script>
+<link rel="preload" href="fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"porządek w firmie","founder":{"@type":"Person","name":"Natalia Wysocka"},"areaServed":"PL","address":{"@type":"PostalAddress","addressLocality":"Gdańsk","addressCountry":"PL"},"description":"Wsparcie operacyjne, procesy, automatyzacje, dokumenty i rozliczenia dla małych firm."}</script>
 <style>
 :root{--krem:#FAF5EE;--zielen:#22704D;--braz:#42302e;--fiolet:#6b47a8;--jfiolet:#b896e8;--piasek:#e9d9b8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--krem);color:var(--braz);font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.5}
+body{margin:0;background:var(--krem);color:var(--braz);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:19px;line-height:1.5}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
@@ -198,6 +197,17 @@ html,body{overflow-x:clip}
 #oferta{background:linear-gradient(180deg,#e9d9b8 0,var(--krem) 110px,var(--krem) 100%)!important}
 #oferta .wrap{padding-top:105px!important}
 }
+/* czcionka: DM Sans */
+body{font-size:17.5px;line-height:1.6}
+h1,h2,h3{letter-spacing:-.02em;font-weight:700}
+h1{line-height:1.05}
+h1 em{font-weight:400}
+.q blockquote{font-size:19px;line-height:1.4}
+.hero p,.hero.small p.lead,.lead2{font-size:19px}
+.cta p{font-size:19px}
+nav a.mono{font-size:14px;letter-spacing:.02em}
+.field label{font-size:18px}.field input,textarea{font-size:19px}
+.facts{font-size:17px}
 </style>
 </head>
 <body>
@@ -218,12 +228,12 @@ html,body{overflow-x:clip}
       <div>
         <div class="label">wsparcie operacyjne · procesy · automatyzacje</div>
         <h1 style="margin-top:18px">Firma działa. Ale działa <em>na Tobie.</em></h1>
-        <p>Dokumenty, procesy, narzędzia, automatyzacje, rozliczenia i finanse. Wchodzę do firmy, robię porządek i zostawiam dokumentację, żeby wszystko działało bez mojej obecności.</p>
+        <p>Porządkuję procesy, dokumenty i narzędzia w małych firmach i biznesach online. Ty wracasz do tego, co rozwija firmę, a wszystko dalej działa bez Twojego pilnowania.</p>
         <p style="margin-top:28px"><a class="btn" style="background:linear-gradient(135deg,#FAF5EE,#e9d9b8);color:#22704D" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Bezpłatna rozmowa 30 min →</a></p>
-        <p class="mono" style="font-size:14px;margin-top:14px">W 30 minut wskażę, od czego zacząć porządki.</p>
+        <p class="mono" style="font-size:14px;margin-top:14px">W 30 minut wskażę, od czego zacząć porządki. Wolisz najpierw sprawdzić sama lub sam? <a href="mapa-procesu.html" style="color:inherit">Policz, ile czasu zjada Ci jedna czynność →</a></p>
         <span class="stat">11 lat pracy z danymi i liczbami</span>
       </div>
-      <figure class="portrait" style="margin:0"><img src="natalia.jpg" alt="Natalia Sójka, porządek w firmie" width="960" height="1200" loading="eager" onerror="this.remove()"></figure>
+      <figure class="portrait" style="margin:0"><img src="natalia.jpg" alt="Natalia Wysocka, porządek w firmie" width="960" height="1200" loading="eager" onerror="this.remove()"></figure>
     </div>
   </div>
 </header>
@@ -239,6 +249,7 @@ html,body{overflow-x:clip}
       <div class="q reveal"><blockquote>„Mam narzędzia, ale nikt ich nie wdrożył. Tylko płacę za subskrypcje.”</blockquote><div class="arrow" aria-hidden="true">→</div><p>Ustawiam narzędzia, które już masz, i łączę je tak, żeby pracowały za Ciebie.</p></div>
       <div class="q reveal"><blockquote>„Zgłoszenie wpada do systemu i nikt do niego nie dzwoni przez trzy dni.”</blockquote><div class="arrow" aria-hidden="true">→</div><p>Ustawiam automatyczne zadania i przypomnienia, żeby żaden kontakt nie ginął.</p></div>
     </div>
+    <p style="margin-top:36px;max-width:60ch">Jedna czynność powtarzana 5 razy w tygodniu po 10 minut to 40 godzin w roku. To przykład z kalkulatora, wpisz swoją. <a href="mapa-procesu.html" style="color:inherit">Policz →</a></p>
   </div>
 </section>
 
@@ -246,6 +257,7 @@ html,body{overflow-x:clip}
   <div class="wrap" style="padding-top:190px;padding-bottom:140px">
     <div class="label" style="color:var(--fiolet)">co konkretnie robię</div>
     <h2 id="t2">Wchodzę, robię, daję wynik.</h2>
+    <p style="max-width:62ch;margin-top:14px">Wiem, jak to jest, kiedy firma trzyma się na jednej osobie. Od 11 lat pracuję z danymi i liczbami, a w firmach zajmuję się procesami, dokumentami i rozliczeniami.</p>
     <div class="offers">
       <article class="reveal"><div class="n" aria-hidden="true">01</div><h3>Dokumenty, rozliczenia i finanse</h3><p>Faktury, umowy, terminy, raporty. Układam obieg dokumentów i pilnuję, żeby nic nie wisiało.</p></article>
       <article class="reveal"><div class="n" aria-hidden="true">02</div><h3>Mapa procesów i procedury</h3><p>Instrukcje i procedury z Twojej głowy na papier, żeby firma mogła działać także bez Ciebie.</p></article>
@@ -259,12 +271,11 @@ html,body{overflow-x:clip}
 <section class="green grain" id="jak" aria-labelledby="t3">
   <div class="wrap">
     <div class="label">jak pracuję</div>
-    <h2 id="t3">Bez rozruchu. Bez tłumaczenia od zera.</h2>
+    <h2 id="t3">Trzy kroki do firmy, która działa bez Twojego pilnowania.</h2>
     <ol class="steps2">
-      <li class="reveal"><div class="num">1</div><h3>Rozmowa 30 min</h3><p>Mówisz, co boli najbardziej. Ja mówię, co z tym zrobić.</p></li>
-      <li class="reveal"><div class="num">2</div><h3>Diagnoza i plan</h3><p>Sprawdzam, jak naprawdę działa firma, i proponuję zakres oraz termin.</p></li>
-      <li class="reveal"><div class="num">3</div><h3>Wdrożenie</h3><p>Przejmuję zadania. Dostajesz raporty, a ja dowożę spokój operacyjny.</p></li>
-      <li class="reveal"><div class="num">4</div><h3>Dokumentacja zostaje</h3><p>Każdy proces jest opisany tak, że możesz go przejąć sama albo przekazać dalej.</p></li>
+      <li class="reveal"><div class="num">1</div><h3>Rozmowa 30 min</h3><p>Mówisz, co boli najbardziej. Ja mówię, od czego zacząć.</p></li>
+      <li class="reveal"><div class="num">2</div><h3>Diagnoza i plan</h3><p>Sprawdzam, jak naprawdę działa firma, i proponuję zakres, termin i cenę.</p></li>
+      <li class="reveal"><div class="num">3</div><h3>Wdrożenie i dokumentacja</h3><p>Przejmuję zadania. Każdy proces zostaje opisany, więc możesz go przejąć samodzielnie albo przekazać dalej.</p></li>
     </ol>
   </div>
 </section>
@@ -286,14 +297,14 @@ html,body{overflow-x:clip}
   <div class="wrap">
     <div class="label">pierwszy krok</div>
     <h2 id="t5">Zacznijmy od rozmowy.</h2>
-    <p>30 minut, bez zobowiązań. Wychodzisz z konkretnym planem, co naprawić najpierw.</p>
+    <p>30 minut, bez zobowiązań. Wychodzisz z planem, co naprawić najpierw. Po porządkach wiesz, kto co robi, nic nie ginie, a Ty wracasz do rozwoju firmy.</p>
     <a class="btn" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Umów bezpłatną rozmowę →</a>
     <div class="url">calendly.com/porzadekwfirmie/30min</div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap"><span>porządek w firmie · Gdańsk</span><span><a href="index.html" style="text-decoration:none">Start</a> · <a href="mapa-procesu.html" style="text-decoration:none">Mapa procesu</a> · <a href="polityka-prywatnosci.html" style="text-decoration:none">Prywatność</a></span></div></footer>
+<footer><div class="wrap"><span>Natalia Wysocka · porządek w firmie · Gdańsk</span><span><a href="index.html" style="text-decoration:none">Start</a> · <a href="mapa-procesu.html" style="text-decoration:none">Mapa procesu</a> · <a href="polityka-prywatnosci.html" style="text-decoration:none">Prywatność</a></span></div></footer>
 
 <noscript><p style="text-align:center;padding:16px">Do poprawnego wyświetlania animacji potrzebny jest JavaScript, ale cała treść jest dostępna.</p></noscript>
 <script>(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){o.observe(e)})})();</script>
