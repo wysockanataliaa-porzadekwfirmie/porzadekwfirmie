@@ -113,6 +113,7 @@ h1 em{font-style:italic;font-weight:400;color:var(--piasek)}
 .cta .wrap{padding-top:150px}
 .cta .btn{background:linear-gradient(135deg,#FAF5EE,#e9d9b8);color:#22704D;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
 .cta .btn:hover{background:linear-gradient(135deg,#fff,#e9d9b8)}
+.offer strong,.o strong{font-weight:700}
 .offer{border-radius:12px;background:rgba(233,217,184,.95)}
 .url{color:#b896e8}
 footer .wrap{opacity:.9}
@@ -247,7 +248,7 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
   <section class="send reveal" id="wyslij" aria-labelledby="t-send">
     <div class="label" style="color:var(--fiolet)">wyślij sobie</div>
     <h2 id="t-send">Dostań wypełnioną mapę na e-mail.</h2>
-    <p class="sub">Wyślę ją na Twój adres. Kopia trafi też do mnie, więc na rozmowie od razu zobaczę Twój proces.</p>
+    <p class="sub">Wyślę ją na Twój adres. Kopia trafi też do mnie. Jeśli umówisz się na konsultację, porozmawiamy o tym.</p>
     <form id="f-send" novalidate>
       <div class="row2">
         <div class="field"><label for="imie">Imię</label><input id="imie" type="text" autocomplete="given-name" maxlength="60"></div>
@@ -281,7 +282,7 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
     <p>Bezpłatna rozmowa, 30 minut. Wychodzisz z planem, co naprawić najpierw.</p>
     <a class="btn" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Umów bezpłatną rozmowę →</a>
     <div class="url">calendly.com/porzadekwfirmie/30min</div>
-    <div class="offer">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę 3 konkretne kroki. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za 50% ceny (rabat do 500 zł). Dla pierwszych 5 osób, najpóźniej do 31.01.2027.</div>
+    <div class="offer">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę <strong>3 konkretne kroki</strong>. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za <strong>50% ceny (rabat do 500 zł niezależnie od wybranej usługi)</strong>. Dla pierwszych 5 osób, najpóźniej <strong>do 28.02.2027</strong>.</div>
   </div>
 </section>
 
@@ -341,7 +342,7 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
       '<table>'+row("Jaki to proces?",d.proces)+row("Ile razy w tygodniu × minut",d.razy+" × "+d.minuty+" min")+row("Kto to robi i w jakich narzędziach?",d.kto)+row("Gdzie to się psuje albo ginie?",d.gdzie)+row("Co ma dziać się samo?",d.samo)+'</table></div>'+
       '<div class="f"><b style="font-size:15pt">Pokaż mi wypełnioną mapę.</b><div style="margin-top:2mm">Na bezpłatnej rozmowie 30 minut wskażę, co zautomatyzować najpierw.</div>'+
       '<div style="margin-top:2mm"><a href="https://calendly.com/porzadekwfirmie/30min">calendly.com/porzadekwfirmie/30min</a></div>'+
-      '<div class="o">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę 3 konkretne kroki. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za 50% ceny (rabat do 500 zł). Dla pierwszych 5 osób, najpóźniej do 31.01.2027.</div></div>';
+      '<div class="o">Dla uczestniczek i uczestników Fety Biznesowych Babeczek: prześlij mi wypełnioną mapę, a w 3 dni robocze odeślę <strong>3 konkretne kroki</strong>. Jeśli zdecydujesz się na współpracę w ciągu 14 dni, pierwsze zlecenie za <strong>50% ceny (rabat do 500 zł niezależnie od wybranej usługi)</strong>. Dla pierwszych 5 osób, najpóźniej <strong>do 28.02.2027</strong>.</div></div>';
   }
   $("b-pdf").addEventListener("click",function(){buildPrint();var t=document.title;document.title="Moja mapa jednego procesu";window.print();setTimeout(function(){document.title=t},500)});
   window.addEventListener("beforeprint",buildPrint);
