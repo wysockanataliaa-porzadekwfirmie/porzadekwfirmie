@@ -255,7 +255,9 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
       </div>
       <div class="hp" aria-hidden="true"><label>Nie wypełniaj<input id="www" type="text" tabindex="-1" autocomplete="off"></label></div>
       <label class="chk"><input id="zgoda" type="checkbox" required>
-        <span>Zgadzam się na wysłanie wypełnionej mapy na podany adres e-mail oraz na przekazanie jej kopii Natalii Wysockiej (porządek w firmie), żeby mogła odpowiedzieć na rozmowie. Dane nie służą do newslettera. <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</span></label>
+        <span>Zgadzam się na wysłanie wypełnionej mapy na podany adres e-mail oraz na przekazanie jej kopii Natalii Wysockiej (porządek w firmie), żeby mogła odpowiedzieć na rozmowie. Bez osobnej zgody poniżej nie wysyłam newslettera. <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</span></label>
+      <label class="chk"><input id="news" type="checkbox">
+        <span>Chcę dostawać newsletter od Natalii Wysockiej (porządek w firmie) na podany adres e-mail. Zgodę mogę wycofać w każdej chwili. Ta zgoda jest dobrowolna.</span></label>
       <button class="btn" type="submit" id="b-send">Wyślij mi mapę</button>
       <p id="msg" role="status" aria-live="polite" class="msg"></p>
     </form>
@@ -325,7 +327,7 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
 <script>
 (function(){
   // Wklej tu adres wdrożonej aplikacji Google (kończy się na /exec):
-  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycby1PtDdnSwisfPZS6JS9NgWF2eunAI7kZLW-3U3Uv3KpzuhN0ak73fCOuR-ob1joy92/exec";
+  var SCRIPT_URL = "";
   var $=function(i){return document.getElementById(i)};
   var esc=function(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")};
   var num=function(v){var n=parseFloat(String(v).replace(",","."));return(isNaN(n)||n<0)?0:n};
@@ -354,7 +356,7 @@ nav a.mono{font-size:14px;letter-spacing:.02em}
     var d=dane();if(!d.proces&&!d.razy){say("Najpierw wpisz proces i liczby w kalkulatorze powyżej.","err");$("proces").focus();return}
     if(!SCRIPT_URL){say("Wysyłka e-mail będzie dostępna za chwilę. Pobierz mapę jako PDF powyżej.","err");return}
     btn.disabled=true;say("Wysyłam…");
-    d.imie=$("imie").value.trim();d.email=em;d.zgoda=true;d.www=$("www").value;
+    d.imie=$("imie").value.trim();d.email=em;d.zgoda=true;d.news=$("news").checked;d.www=$("www").value;
     fetch(SCRIPT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)})
       .then(function(r){return r.json()})
       .then(function(j){btn.disabled=false;if(j&&j.ok){say("Wysłane. Sprawdź skrzynkę (zajrzyj też do spamu).","ok");f.reset()}else{say("Nie udało się wysłać. Pobierz mapę jako PDF i spróbuj później.","err")}})
