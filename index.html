@@ -244,45 +244,6 @@ nav{padding:14px 0;gap:8px}
 .cta .wrap{padding-top:64px!important;padding-bottom:64px!important}
 .sec{padding:0!important}
 </style>
-<style id="opinie-css">
-.opinie{padding:56px 0;background:var(--piasek)}
-.phones{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:56px;margin-top:40px}
-.phone{margin:0;width:340px;max-width:100%}
-.ph{background:#0b1115;border:10px solid var(--braz);border-radius:42px;overflow:hidden;box-shadow:0 34px 60px -28px rgba(66,48,46,.75)}
-.phone.l .ph{transform:rotate(-3deg)}.phone.r .ph{transform:rotate(3deg)}
-.ph{position:relative;box-shadow:0 0 0 2px #7a625d,inset 0 0 0 1px rgba(255,255,255,.14),0 2px 3px rgba(66,48,46,.45),0 12px 18px -4px rgba(66,48,46,.4),0 32px 40px -12px rgba(66,48,46,.45),22px 60px 70px -24px rgba(66,48,46,.55)}
-.ph::after{content:"";position:absolute;inset:0;border-radius:32px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.03) 28%,transparent 42%)}
-.phone.r .ph{box-shadow:0 0 0 2px #7a625d,inset 0 0 0 1px rgba(255,255,255,.14),0 2px 3px rgba(66,48,46,.45),0 12px 18px -4px rgba(66,48,46,.4),0 32px 40px -12px rgba(66,48,46,.45),-22px 60px 70px -24px rgba(66,48,46,.55)}
-.ph-top{color:#fff;font-weight:500;font-size:16px;padding:18px 18px 12px;border-bottom:1px solid #222c31}
-.ph-screen{height:520px;overflow-y:auto;padding:12px;scrollbar-width:thin;scrollbar-color:#566 #0b1115}
-.phone.r .ph-screen{display:flex;flex-direction:column;justify-content:center}
-@media (max-width:600px){.phone.r .ph-screen{height:auto}}
-.ph-screen img{display:block;width:100%;height:auto;border-radius:12px}
-.phone figcaption{margin-top:22px;text-align:center;font:14px 'IBM Plex Mono',monospace}
-.op-src{margin:36px auto 0;max-width:60ch;text-align:center;font-size:14px}
-@media (max-width:600px){.phone.l .ph{transform:rotate(-1deg)}.phone.r .ph{transform:rotate(1deg)}.phones{gap:36px}}
-</style>
-<style id="telefony-3d">
-.phone{position:relative;perspective:1300px}
-.phone .ph{position:relative;overflow:visible;border:0;padding:9px;border-radius:52px;background:linear-gradient(145deg,#8b746f 0,#42302e 18%,#241918 52%,#5d4744 82%,#a08a84 100%)}
-.phone .ph::after{content:"";position:absolute;inset:9px;border-radius:43px;background:linear-gradient(112deg,rgba(255,255,255,.16) 0,rgba(255,255,255,.05) 24%,transparent 24.5%);pointer-events:none}
-.ph-top{position:relative;background:#0b1115;border-radius:43px 43px 0 0;padding:46px 20px 12px}
-.ph-top::before{content:"";position:absolute;top:13px;left:50%;width:96px;height:24px;margin-left:-48px;border-radius:20px;background:radial-gradient(circle at 76px 12px,#1d3550 0 4px,#000 5px)}
-.ph-screen{background:#0b1115;border-radius:0 0 43px 43px;padding-bottom:28px}
-.ph::before{content:"";position:absolute;top:128px;width:5px;height:74px;border-radius:4px;background:linear-gradient(90deg,#a08a84,#42302e)}
-.phone.l .ph::before{left:-13px;box-shadow:0 92px 0 #6b5350}
-.phone.r .ph::before{right:-13px;box-shadow:0 92px 0 #6b5350}
-.phone.l .ph{transform:rotateY(17deg) rotateX(5deg) rotate(-4deg);box-shadow:-2px 1px 0 #7a625d,-4px 2px 0 #5d4744,-6px 3px 0 #4a3735,-8px 4px 0 #33231f,-10px 6px 6px rgba(36,25,24,.7),-18px 22px 22px -6px rgba(36,25,24,.6),-34px 48px 50px -14px rgba(36,25,24,.55),-52px 80px 90px -20px rgba(36,25,24,.5)}
-.phone.r .ph{transform:rotateY(-17deg) rotateX(5deg) rotate(4deg);box-shadow:2px 1px 0 #7a625d,4px 2px 0 #5d4744,6px 3px 0 #4a3735,8px 4px 0 #33231f,10px 6px 6px rgba(36,25,24,.7),18px 22px 22px -6px rgba(36,25,24,.6),34px 48px 50px -14px rgba(36,25,24,.55),52px 80px 90px -20px rgba(36,25,24,.5)}
-.phone::after{content:"";display:block;width:82%;height:26px;margin:22px auto -8px;border-radius:50%;background:rgba(36,25,24,.45);filter:blur(16px)}
-.phone figcaption{margin-top:40px;position:relative;z-index:2}
-.phone.r .ph::before{top:64px;height:44px;box-shadow:0 56px 0 #6b5350}
-.phones{gap:80px}
-@media (max-width:600px){
-.phones{gap:44px}.phone{width:300px}
-.phone.l .ph{transform:rotateY(7deg) rotate(-2deg)}.phone.r .ph{transform:rotateY(-7deg) rotate(2deg)}
-}
-</style>
 </head>
 <body>
 <a class="skip" href="#glowna">Przejdź do treści</a>
@@ -293,7 +254,7 @@ nav{padding:14px 0;gap:8px}
     <nav aria-label="Nawigacja główna">
       <a class="brand" href="./">porządek w firmie</a>
       <span style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center">
-        <a href="oferta.html" class="mono" style="text-decoration:none">Oferta</a><a href="portfolio.html" class="mono" style="text-decoration:none">Portfolio</a><a href="o-mnie.html" class="mono" style="text-decoration:none">O mnie</a><a href="faq.html" class="mono" style="text-decoration:none">FAQ</a><a href="kontakt.html" class="mono" style="text-decoration:none">Kontakt</a>
+        <a href="oferta.html" class="mono" style="text-decoration:none">Oferta</a><a href="portfolio.html" class="mono" style="text-decoration:none">Portfolio</a><a href="opinie.html" class="mono" style="text-decoration:none">Opinie</a><a href="o-mnie.html" class="mono" style="text-decoration:none">O mnie</a><a href="faq.html" class="mono" style="text-decoration:none">FAQ</a><a href="kontakt.html" class="mono" style="text-decoration:none">Kontakt</a>
         <a href="mapa-procesu.html" class="mono" style="font-size:14px;text-decoration:none">Mapa procesu</a>
         <a class="btn ghost" style="color:var(--krem);border-color:var(--krem);padding:12px 20px" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Bezpłatna rozmowa</a>
       </span>
@@ -371,15 +332,12 @@ nav{padding:14px 0;gap:8px}
   </div>
 </section>
 
-<section class="opinie" aria-labelledby="t-op">
+<section class="op-teaser" aria-labelledby="t-op" style="background:var(--piasek);padding:56px 0;text-align:center">
   <div class="wrap">
     <div class="label">opinie</div>
-    <h2 id="t-op">Co mówią osoby, z którymi pracowałam.</h2>
-    <div class="phones">
-      <figure class="phone l"><div class="ph"><div class="ph-top">Wioletta G.</div><div class="ph-screen" tabindex="0" role="region" aria-label="Opinia: Wioletta G., przewiń, aby przeczytać"><img src="img/opinia-wioletta.jpg" width="963" height="2352" loading="lazy" alt="Z czystym sumieniem polecam Natalię Wysocką jako specjalistkę w porządkowaniu i usprawnianiu pracy firm: procesów, dokumentów i narzędzi. Natalia to osoba niezwykle sumienna, pracowita i dokładna, ale to, co szczególnie ją wyróżnia, to ogromne poczucie odpowiedzialności za powierzone zadania. Jeżeli potrzebujesz komuś zlecić zadanie i po prostu wyrzucić je z głowy, to Natalia jest idealną osobą! Nie musisz pamiętać, żeby sprawdzić, czy coś zostało zrobione. To ona będzie pilnować tematu, przypominać się i dopytywać aż do skutku. Pamięta o wszystkim, co większości z nas najczęściej wypada z głowy, i świetnie odnajduje się w tych wszystkich nudnych, żmudnych i męczących zadaniach, które ktoś przecież musi uporządkować. Uwielbiam w niej to, że łączy profesjonalizm z ogromną empatią i taką naturalną, pozytywną energią. Jest zdeterminowana, żeby dowieźć wynik, więc jeżeli potrzebuje od Ciebie informacji, to będzie wiercić Ci dziurę w brzuchu, ale zrobi to w tak sympatyczny sposób, że nawet nie będziesz mieć jej tego za złe! Dla mnie ogromną wartością we współpracy jest poczucie, że mogę na kimś polegać, że nie muszę wszystkiego kontrolować i o wszystkim pamiętać. I właśnie takie poczucie daje współpraca z Natalią. Jeżeli szukasz kogoś, kto nie tylko wykonuje zadania, ale naprawdę bierze za nie odpowiedzialność, to zdecydowanie polecam odezwać się do Natalii."></div></div><figcaption>Wioletta G.<br><span style="opacity:.7">przewiń w telefonie, aby przeczytać całość</span></figcaption></figure>
-      <figure class="phone r"><div class="ph"><div class="ph-top">Ania O.</div><div class="ph-screen" tabindex="0" role="region" aria-label="Opinia: Ania O., przewiń, aby przeczytać"><img src="img/opinia-ania.jpg" width="1024" height="524" loading="lazy" alt="Bardzo cenię sobie współpracę z Natalią. To osoba w pełni zaangażowana i pracowita, która świetnie prowadzi przez cały proces. Cierpliwie wyjaśnia szczegóły i odpowiada na pojawiające się pytania. Wyróżnia ją otwartość na uwagi oraz duża życzliwość, co sprawia, że komunikacja przebiega sprawnie i w świetnej atmosferze. Zdecydowanie polecam!"></div></div><figcaption>Ania O.</figcaption></figure>
-    </div>
-    <p class="op-src">Opinie pochodzą od osób, z którymi pracowałam, otrzymałam je bezpośrednio od nich na WhatsAppie. Treści opinii nie zmieniam, publikuję je za ich zgodą.</p>
+    <h2 id="t-op" style="max-width:760px;margin:12px auto 0;font-size:clamp(22px,3.2vw,30px);line-height:1.3">„Jeżeli potrzebujesz komuś zlecić zadanie i po prostu wyrzucić je z głowy, to Natalia jest idealną osobą!”</h2>
+    <p class="mono" style="font-size:14px;margin:14px 0 24px">Wioletta G.</p>
+    <a class="btn" href="opinie.html">Przeczytaj opinie →</a>
   </div>
 </section>
 
@@ -399,6 +357,5 @@ nav{padding:14px 0;gap:8px}
 <noscript><p style="text-align:center;padding:16px">Do poprawnego wyświetlania animacji potrzebny jest JavaScript, ale cała treść jest dostępna.</p></noscript>
 <script>(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){o.observe(e)})})();</script>
 <script>(function(){var n=document.querySelector("nav"),m=n&&n.querySelector(":scope>span");if(!m)return;m.classList.add("menu");m.id="menu";var b=document.createElement("button");b.type="button";b.className="menu-btn";b.textContent="Menu";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","menu");n.insertBefore(b,m);function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"Zamknij":"Menu"}b.addEventListener("click",function(){set(!m.classList.contains("open"))});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){set(false);b.focus()}})})();document.documentElement.classList.add("js")</script>
-<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;document.querySelectorAll(".ph-screen").forEach(function(el){var t,y=0,stop=false;function end(){stop=true;clearInterval(t)}["pointerdown","pointerenter","wheel","touchstart","focus"].forEach(function(n){el.addEventListener(n,end,{passive:true})});new IntersectionObserver(function(a){clearInterval(t);if(!a[0].isIntersecting||stop)return;y=el.scrollTop;t=setInterval(function(){if(Math.abs(el.scrollTop-y)>2){end();return}y+=1;el.scrollTop=y;if(y>=el.scrollHeight-el.clientHeight)end()},50)},{threshold:.7}).observe(el)})})();</script>
 </body>
 </html>
