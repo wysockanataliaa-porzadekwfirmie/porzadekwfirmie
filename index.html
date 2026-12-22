@@ -262,6 +262,27 @@ nav{padding:14px 0;gap:8px}
 .op-src{margin:36px auto 0;max-width:60ch;text-align:center;font-size:14px}
 @media (max-width:600px){.phone.l .ph{transform:rotate(-1deg)}.phone.r .ph{transform:rotate(1deg)}.phones{gap:36px}}
 </style>
+<style id="telefony-3d">
+.phone{position:relative;perspective:1300px}
+.phone .ph{position:relative;overflow:visible;border:0;padding:9px;border-radius:52px;background:linear-gradient(145deg,#8b746f 0,#42302e 18%,#241918 52%,#5d4744 82%,#a08a84 100%)}
+.phone .ph::after{content:"";position:absolute;inset:9px;border-radius:43px;background:linear-gradient(112deg,rgba(255,255,255,.16) 0,rgba(255,255,255,.05) 24%,transparent 24.5%);pointer-events:none}
+.ph-top{position:relative;background:#0b1115;border-radius:43px 43px 0 0;padding:46px 20px 12px}
+.ph-top::before{content:"";position:absolute;top:13px;left:50%;width:96px;height:24px;margin-left:-48px;border-radius:20px;background:radial-gradient(circle at 76px 12px,#1d3550 0 4px,#000 5px)}
+.ph-screen{background:#0b1115;border-radius:0 0 43px 43px;padding-bottom:28px}
+.ph::before{content:"";position:absolute;top:128px;width:5px;height:74px;border-radius:4px;background:linear-gradient(90deg,#a08a84,#42302e)}
+.phone.l .ph::before{left:-13px;box-shadow:0 92px 0 #6b5350}
+.phone.r .ph::before{right:-13px;box-shadow:0 92px 0 #6b5350}
+.phone.l .ph{transform:rotateY(17deg) rotateX(5deg) rotate(-4deg);box-shadow:-2px 1px 0 #7a625d,-4px 2px 0 #5d4744,-6px 3px 0 #4a3735,-8px 4px 0 #33231f,-10px 6px 6px rgba(36,25,24,.7),-18px 22px 22px -6px rgba(36,25,24,.6),-34px 48px 50px -14px rgba(36,25,24,.55),-52px 80px 90px -20px rgba(36,25,24,.5)}
+.phone.r .ph{transform:rotateY(-17deg) rotateX(5deg) rotate(4deg);box-shadow:2px 1px 0 #7a625d,4px 2px 0 #5d4744,6px 3px 0 #4a3735,8px 4px 0 #33231f,10px 6px 6px rgba(36,25,24,.7),18px 22px 22px -6px rgba(36,25,24,.6),34px 48px 50px -14px rgba(36,25,24,.55),52px 80px 90px -20px rgba(36,25,24,.5)}
+.phone::after{content:"";display:block;width:82%;height:26px;margin:22px auto -8px;border-radius:50%;background:rgba(36,25,24,.45);filter:blur(16px)}
+.phone figcaption{margin-top:40px;position:relative;z-index:2}
+.phone.r .ph::before{top:64px;height:44px;box-shadow:0 56px 0 #6b5350}
+.phones{gap:80px}
+@media (max-width:600px){
+.phones{gap:44px}.phone{width:300px}
+.phone.l .ph{transform:rotateY(7deg) rotate(-2deg)}.phone.r .ph{transform:rotateY(-7deg) rotate(2deg)}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#glowna">Przejdź do treści</a>
