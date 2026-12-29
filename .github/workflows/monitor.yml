@@ -1,0 +1,19 @@
+name: Monitoring strony
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dostepnosc podstron
+        run: |
+          for p in "" oferta.html portfolio.html kontakt.html mapa-procesu.html robots.txt sitemap.xml; do
+            curl -fsS --retry 3 -o /dev/null "https://porzadekwfirmie.pl/$p"
+          done
+      - name: Certyfikat wazny jeszcze min. 14 dni
+        run: |
+          echo | openssl s_client -connect porzadekwfirmie.pl:443 -servername porzadekwfirmie.pl 2>/dev/null \
+            | openssl x509 -noout -checkend 1209600
