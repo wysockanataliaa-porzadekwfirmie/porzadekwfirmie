@@ -573,11 +573,7 @@ nav{padding:14px 0;gap:8px}
 <header class="hero small grain">
   <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
   <div class="wrap">
-    <nav aria-label="Nawigacja główna">
-      <a class="brand" href="./">porządek w firmie</a>
-      <span class="nav-links" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center"><a href="oferta.html" class="mono" style="text-decoration:none">Oferta</a><a href="portfolio.html" class="mono" style="text-decoration:none">Portfolio</a><a href="opinie.html" class="mono" style="text-decoration:none">Opinie</a><a href="o-mnie.html" class="mono" style="text-decoration:none">O mnie</a><a href="faq.html" class="mono" aria-current="page" style="text-decoration:none">FAQ</a><a href="kontakt.html" class="mono" style="text-decoration:none">Kontakt</a><a href="mapa-procesu.html" class="mono" style="text-decoration:none">Mapa procesu</a>
-        <a class="btn ghost" style="color:var(--krem);border-color:var(--krem);padding:12px 20px" href="https://calendly.com/porzadekwfirmie/30min" rel="noopener">Bezpłatna rozmowa</a></span>
-    </nav>
+    <nav aria-label="Nawigacja główna"><a class="brand" href="./">porządek w firmie</a><div class="menu" id="menu"><a href="oferta.html">Oferta</a><a href="portfolio.html">Realizacje</a><a href="o-mnie.html">O mnie</a><a href="kontakt.html">Kontakt</a><a class="btn light" href="https://calendly.com/porzadekwfirmie/30min" target="_blank" rel="noopener">Umów rozmowę</a></div></nav>
     <div class="label" style="margin-top:44px">faq</div>
     <h1 style="margin-top:14px">Najczęstsze pytania.</h1>
     <p class="lead">Dostępy, poufność, tryb współpracy i co zostaje po projekcie.</p>
@@ -600,8 +596,54 @@ nav{padding:14px 0;gap:8px}
     <div class="url">calendly.com/porzadekwfirmie/30min</div>
   </div>
 </section>
-<footer><div class="wrap"><span>Natalia Wysocka · porządek w firmie · Gdańsk</span><span><a href="./" style="text-decoration:none">Start</a> · <a href="mapa-procesu.html" style="text-decoration:none">Mapa procesu</a> · <a href="polityka-prywatnosci.html" style="text-decoration:none">Prywatność</a></span></div></footer>
+<footer><div class="wrap"><div class="grid3">
+<div><strong>porządek w firmie</strong><p>Natalia Wysocka · Gdańsk<br><a href="mailto:natalia@porzadekwfirmie.pl">natalia@porzadekwfirmie.pl</a></p></div>
+<div><a href="oferta.html">Oferta</a><br><a href="portfolio.html">Realizacje</a><br><a href="o-mnie.html">O mnie</a><br><a href="opinie.html">Opinie</a></div>
+<div><a href="mapa-procesu.html">Kalkulator czasu</a><br><a href="faq.html">FAQ</a><br><a href="kontakt.html">Kontakt</a><br><a href="polityka-prywatnosci.html">Polityka prywatności</a></div>
+</div></div></footer>
 <script>(function(){var els=document.querySelectorAll(".reveal");if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.08});els.forEach(function(e){o.observe(e)})})();</script>
-<script>(function(){var n=document.querySelector("nav"),m=n&&n.querySelector(":scope>span");if(!m)return;m.classList.add("menu");m.id="menu";var b=document.createElement("button");b.type="button";b.className="menu-btn";b.textContent="Menu";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","menu");n.insertBefore(b,m);function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"Zamknij":"Menu"}b.addEventListener("click",function(){set(!m.classList.contains("open"))});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){set(false);b.focus()}})})();document.documentElement.classList.add("js")</script>
+
+<script>(function(){var m=document.getElementById("menu"),b=document.createElement("button");b.type="button";b.className="menu-btn";b.textContent="Menu";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","menu");m.parentNode.insertBefore(b,m);function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"Zamknij":"Menu"}b.addEventListener("click",function(){set(!m.classList.contains("open"))});m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});document.documentElement.classList.add("js")})()</script>
+<style id="wyglad">
+:root{--fiolet:#22704D;--jfiolet:#e9d9b8}
+body{font-family:'DM Sans',system-ui,sans-serif!important;font-size:18px}
+.mono,.label,.btn,nav .brand,.field small,.hint,.steps .n,footer,footer *{font-family:'DM Sans',system-ui,sans-serif!important}
+.label{font-size:14px!important;font-weight:700!important;letter-spacing:.14em!important}
+.wrap{max-width:1120px}
+.grain::before,.grain::after,.blob{display:none!important}
+.btn{display:inline-flex!important;align-items:center;justify-content:center;min-height:50px;padding:0 24px!important;border-radius:999px!important;font-weight:700!important;font-size:17px!important;letter-spacing:0!important;box-shadow:none!important}
+header.hero{background:radial-gradient(900px 620px at 18% 0%,#3a9a72 0%,rgba(58,154,114,0) 70%),linear-gradient(135deg,#24724f 0%,#1a5038 55%,#0f2f22 100%)!important;color:#FAF5EE!important}
+header.hero .wrap{padding-top:0!important;padding-bottom:64px!important}
+header.hero nav{padding:20px 0;margin:0 0 36px}
+header.hero h1{font-size:clamp(36px,4.4vw,58px)!important;line-height:1.14!important}
+header.hero h1::after{content:"";display:block;width:96px;height:5px;border-radius:3px;background:#e9d9b8;margin-top:24px}
+header.hero .label{color:#e9d9b8!important}
+header.hero p{color:#e9d9b8}
+nav .brand{font-weight:700!important;letter-spacing:.2em!important;font-size:14px!important;text-transform:uppercase;text-decoration:none;color:inherit}
+nav .menu{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+nav .menu a{text-decoration:none;font-size:17px;min-height:44px;display:inline-flex;align-items:center;color:#FAF5EE}
+nav .menu a[aria-current]{border-bottom:2px solid #e9d9b8}
+nav .menu a.btn{background:#FAF5EE!important;border:2px solid #FAF5EE!important;color:#22704D!important;min-height:46px}
+.menu-btn{display:none}
+section.cta{background:linear-gradient(135deg,#24724f,#123826)!important}
+section.cta .btn{background:#FAF5EE!important;color:#22704D!important;border:2px solid #FAF5EE!important}
+.cta .label{color:#e9d9b8!important}
+.card,.q,details,.example,.result,.opinie article,.opinie figure,.opinie blockquote{border-radius:16px}
+footer{background:#42302e!important;color:#e9d9b8!important;padding:56px 0 32px!important;font-size:16px;border:0!important}
+footer .wrap{display:block!important;padding-top:0!important;padding-bottom:0!important}
+footer a{color:#FAF5EE!important;display:inline-block;padding:4px 0;text-decoration:none}
+footer strong{color:#FAF5EE}
+footer .grid3{display:grid!important;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 auto}
+@media(max-width:900px){footer .grid3{grid-template-columns:1fr}
+.js .menu-btn{display:inline-flex!important;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #FAF5EE;background:transparent;color:#FAF5EE;font:inherit;margin:0}
+.js nav .menu{display:none;width:100%;flex-direction:column;align-items:flex-start}.js nav .menu.open{display:flex}}
+body *:not(svg):not(svg *){font-family:'DM Sans',system-ui,sans-serif!important}
+footer,footer *{letter-spacing:normal!important;text-transform:none!important}
+footer strong{letter-spacing:.2em!important;text-transform:uppercase!important;font-size:14px}
+footer p{margin:8px 0 0}
+body>header.hero .wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 28px}
+@media(max-width:600px){.btn{padding:10px 20px!important;text-align:center;line-height:1.3}}
+</style>
 </body>
 </html>
