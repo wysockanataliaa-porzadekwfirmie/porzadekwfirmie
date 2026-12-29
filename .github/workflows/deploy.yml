@@ -1,0 +1,46 @@
+name: Publikacja na SEOHost
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Wersja do opublikowania (commit lub tag), puste = najnowsza"
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: deploy-seohost
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HAS_FTP: ${{ secrets.FTP_HOST != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
+      - name: Przygotuj tylko pliki publiczne
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          git ls-files -z | grep -zvE '(^|/)\.|^CNAME$|\.(env|sql|bak|md|yml|yaml|sh|ini|log)$' \
+            | xargs -0 -I{} cp --parents "{}" "$RUNNER_TEMP/site/"
+          if [ -f .htaccess ]; then cp .htaccess "$RUNNER_TEMP/site/"; fi
+          test -s "$RUNNER_TEMP/site/index.html"
+      - name: Brak sekretow
+        if: env.HAS_FTP != 'true'
+        run: echo "::warning::Publikacja pominieta - dodaj sekrety FTP_HOST, FTP_USER, FTP_PASSWORD"
+      - name: Wyslij przez FTPS (szyfrowane, certyfikat weryfikowany)
+        if: env.HAS_FTP == 'true'
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp >/dev/null
+          cd "$RUNNER_TEMP/site"
+          lftp --env-password -u "$FTP_USER" "ftp://$FTP_HOST" -e "set cmd:fail-exit yes; set ftp:ssl-force yes; set ftp:ssl-protect-data yes; set ssl:verify-certificate yes; mirror -R --ignore-time --no-perms . .; bye"
+      - name: Sprawdz strone po publikacji
+        run: curl -fsS --retry 3 -o /dev/null https://porzadekwfirmie.pl/
