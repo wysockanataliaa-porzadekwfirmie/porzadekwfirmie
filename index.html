@@ -32,10 +32,16 @@ nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center
 nav .brand{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:14px;text-decoration:none}
 .menu{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}.menu a{text-decoration:none;font-size:17px;min-height:44px;display:inline-flex;align-items:center}
 .menu a.btn{min-height:46px}.menu-btn{display:none}
-header.dark{padding-bottom:72px}
-.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding-top:48px}
+header.dark{padding-bottom:88px;background:radial-gradient(900px 620px at 18% 0%,#3a9a72 0%,rgba(58,154,114,0) 70%),linear-gradient(135deg,#24724f 0%,#1a5038 55%,#0f2f22 100%)}
+header h1{font-size:clamp(38px,4.4vw,58px);line-height:1.16}
+.rule{display:block;width:96px;height:5px;border-radius:3px;background:var(--p);margin:8px 0 28px}
+header .lead{color:var(--p);font-size:clamp(20px,2vw,24px);max-width:19em}
+.stage{perspective:1400px;padding:12px 0}
+.tablet{background:linear-gradient(145deg,#5a4643,#35262f 45%,#4a3836);border-radius:26px;padding:14px;transform:rotateY(-14deg) rotateX(5deg) rotate(1.5deg);box-shadow:-18px 34px 60px rgba(0,0,0,.45),inset 0 0 0 2px rgba(233,217,184,.18)}
+.tablet img{width:100%;border-radius:14px;background:#FAF5EE}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center;padding-top:48px}
 .hero>*{min-width:0}.shot{border-radius:var(--r);overflow:hidden;border:1px solid rgba(66,48,46,.15);background:#111}
-.shot img{width:100%}header .shot{border-color:rgba(250,245,238,.3)}header .shot img{aspect-ratio:4/3;object-fit:cover;object-position:left top}
+.shot img{width:100%}
 .cap{font-size:14px;opacity:.85;margin:10px 0 0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
@@ -62,11 +68,11 @@ footer .grid3{margin:0 auto}
 <header class="dark"><div class="wrap">
 <nav aria-label="Nawigacja główna"><a class="brand" href="./">porządek w firmie</a>
 <div class="menu" id="menu"><a href="oferta.html">Oferta</a><a href="portfolio.html">Realizacje</a><a href="#o-mnie">O mnie</a><a href="#kontakt">Kontakt</a><a class="btn light" href="https://calendly.com/porzadekwfirmie/30min" target="_blank" rel="noopener">Umów rozmowę</a></div></nav>
-<div class="hero"><div><p class="eye">Procesy i automatyzacje dla małych firm</p>
-<h1>Wchodzę, robię i zostawiam porządek.</h1>
-<p class="lead">Układam procesy i automatyzuję to, co dziś robisz ręcznie: zgłoszenia, przypomnienia, maile i raporty. Firma działa dalej bez Twojego pilnowania.</p>
+<div class="hero"><div>
+<h1>Wchodzę, robię<br>i zostawiam<br>porządek.</h1><span class="rule" aria-hidden="true"></span>
+<p class="lead">Procesy, automatyzacje i narzędzia dopasowane do Twojej firmy.</p>
 <div class="btns"><a class="btn light" href="https://calendly.com/porzadekwfirmie/30min" target="_blank" rel="noopener">Umów bezpłatną rozmowę</a><a class="btn line" href="#realizacje">Zobacz moje realizacje</a></div></div>
-<div><div class="shot"><img src="img/crm-kanban.png" alt="Kanban klientów: etapy, terminy i faktury na jednym ekranie" width="1313" height="457"></div><p class="cap">Przykładowy widok Kanbana: etap każdego klienta, terminy i faktury na jednym ekranie.</p></div></div>
+<div class="stage"><div class="tablet"><img src="img/kanban-jasny.png" alt="Kanban zamówień pracowni: etapy, płatności i terminy na jednym ekranie (dane przykładowe)" width="1664" height="975"></div></div></div>
 </div></header>
 <main id="glowna">
 <section class="nums" aria-label="Doświadczenie w liczbach"><div class="wrap grid3">
@@ -99,7 +105,7 @@ footer .grid3{margin:0 auto}
 <section class="white" id="narzedzia"><div class="wrap"><p class="eye">Narzędzia szyte pod Ciebie</p><h2>Kanbany i kalkulatory zrobione pod Twoją firmę.</h2>
 <p class="lead">Narzędzie dopasowane do firmy, a nie firma dopasowana do narzędzia.</p>
 <div class="grid2">
-<article class="card tool"><div class="shot"><img src="img/crm-kanban.png" alt="Przykładowy Kanban klientów z etapami i statusem faktur" width="1313" height="457" loading="lazy"></div><h3 style="margin-top:20px">Kanban i system zarządzania</h3><p>Statusy, automatyczne przypisywanie zadań, powiadomienia dla zespołu i folder każdego klienta w jednym miejscu.</p><a class="more" href="demo-zamowienia.html">Zobacz, jak działa (demo) →</a></article>
+<article class="card tool"><div class="shot"><img src="img/kanban-jasny.png" alt="Przykładowy Kanban zamówień z etapami i płatnościami" width="1664" height="975" loading="lazy"></div><h3 style="margin-top:20px">Kanban i system zarządzania</h3><p>Statusy, automatyczne przypisywanie zadań, powiadomienia dla zespołu i folder każdego klienta w jednym miejscu.</p><a class="more" href="demo-zamowienia.html">Zobacz, jak działa (demo) →</a></article>
 <article class="card tool"><div class="shot calcimg"><img src="img/kalkulator.jpg" alt="Kalkulator ofertowy dla firmy remontowej, wersja demonstracyjna" width="1000" height="1703" loading="lazy"></div><h3 style="margin-top:20px">Kalkulator ofertowy</h3><p>Wypełniasz kalkulator, a system składa ofertę PDF w wyglądzie Twojej firmy. Oferta gotowa w 3 minuty zamiast w 3 godziny.</p><a class="more" href="oferta.html#us-4">Szczegóły usługi →</a></article>
 </div></div></section>
 
