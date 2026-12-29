@@ -41,6 +41,6 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq lftp >/dev/null
           cd "$RUNNER_TEMP/site"
-          lftp --env-password -u "$FTP_USER" "ftp://$FTP_HOST" -e "set cmd:fail-exit yes; set ftp:ssl-force yes; set ftp:ssl-protect-data yes; set ssl:verify-certificate yes; mirror -R --ignore-time --no-perms . .; bye"
+          lftp --env-password -u "$FTP_USER" "ftp://$FTP_HOST" -e "set cmd:fail-exit yes; set ftp:ssl-force yes; set ftp:ssl-protect-data yes; set ssl:verify-certificate yes; mirror -R --transfer-all --no-perms . .; bye"
       - name: Sprawdz strone po publikacji
         run: curl -fsS --retry 3 -o /dev/null https://porzadekwfirmie.pl/
