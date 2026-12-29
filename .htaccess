@@ -1,0 +1,24 @@
+# porzadekwfirmie.pl - konfiguracja serwera (LiteSpeed/Apache)
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# odnawianie certyfikatu musi dzialac bez przekierowan
+RewriteRule ^\.well-known/ - [L]
+RewriteCond %{HTTP_HOST} ^www\.porzadekwfirmie\.pl$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} ^(www\.)?porzadekwfirmie\.pl$ [NC]
+RewriteRule ^(.*)$ https://porzadekwfirmie.pl/$1 [R=301,L]
+# pliki ukryte, konfiguracyjne i kopie
+RewriteRule (^|/)\.(?!well-known) - [F]
+RewriteRule \.(env|sql|bak|old|ini|log|sh|yml|yaml|md)$ - [F,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+# HSTS: bez includeSubDomains
+Header always set Strict-Transport-Security "max-age=86400" "expr=%{HTTPS} == 'on'"
+</IfModule>
