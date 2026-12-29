@@ -36,6 +36,15 @@ header.dark{padding-bottom:88px;background:radial-gradient(900px 620px at 18% 0%
 header h1{font-size:clamp(38px,4.4vw,58px);line-height:1.16}
 .rule{display:block;width:96px;height:5px;border-radius:3px;background:var(--p);margin:8px 0 28px}
 header .lead{color:var(--p);font-size:clamp(20px,2vw,24px);max-width:19em}
+.tablet{display:block;cursor:zoom-in}
+.hint{text-align:center;color:var(--p);font-size:15px;margin-top:22px}
+#big{margin:auto;width:min(1500px,96vw);max-height:94vh;padding:14px;border:0;border-radius:18px;background:#FAF5EE;text-align:center}
+#big::backdrop{background:rgba(20,35,28,.82)}
+#big .pan{overflow:auto;max-height:calc(94vh - 130px)}
+#big img{display:block;width:100%;height:auto}
+#big .x{display:block;margin:0 0 8px auto;width:44px;height:44px;border:0;border-radius:50%;background:#e9d9b8;color:#42302e;font-size:26px;cursor:pointer}
+#big .go{display:inline-block;margin-top:12px;background:#22704D;color:#FAF5EE;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none}
+@media(max-width:700px){#big img{width:900px;max-width:none}}
 .stage{perspective:1400px;padding:12px 0}
 .tablet{background:linear-gradient(145deg,#5a4643,#35262f 45%,#4a3836);border-radius:26px;padding:14px;transform:rotateY(-14deg) rotateX(5deg) rotate(1.5deg);box-shadow:-18px 34px 60px rgba(0,0,0,.45),inset 0 0 0 2px rgba(233,217,184,.18)}
 .tablet img{width:100%;border-radius:14px;background:#FAF5EE}
@@ -72,13 +81,15 @@ footer .grid3{margin:0 auto}
 <h1>Wchodzę, robię<br>i zostawiam<br>porządek.</h1><span class="rule" aria-hidden="true"></span>
 <p class="lead">Procesy, automatyzacje i narzędzia dopasowane do Twojej firmy.</p>
 <div class="btns"><a class="btn light" href="https://calendly.com/porzadekwfirmie/30min" target="_blank" rel="noopener">Umów bezpłatną rozmowę</a><a class="btn line" href="#realizacje">Zobacz moje realizacje</a></div></div>
-<div class="stage"><div class="tablet"><img src="img/kanban-jasny.png" alt="Kanban zamówień pracowni: etapy, płatności i terminy na jednym ekranie (dane przykładowe)" width="1664" height="975"></div></div></div>
+<div class="stage"><a class="tablet" id="zoom" href="img/kanban-jasny.png" aria-label="Powiększ Kanban"><img src="img/kanban-jasny.png" alt="Kanban zamówień pracowni: etapy, płatności i terminy na jednym ekranie (dane przykładowe)" width="1664" height="975"></a><p class="hint">Kliknij ekran, żeby powiększyć</p></div>
+<dialog id="big" aria-label="Powiększony Kanban"><button type="button" class="x" aria-label="Zamknij">×</button><div class="pan"><img src="img/kanban-jasny.png" alt="Powiększony przykładowy Kanban zamówień" width="1664" height="975"></div><a class="go" href="demo-zamowienia.html">Otwórz działające demo</a></dialog>
+<script>(function(){var z=document.getElementById('zoom'),d=document.getElementById('big');if(!d.showModal)return;z.addEventListener('click',function(e){e.preventDefault();d.showModal()});d.addEventListener('click',function(e){if(e.target===d||e.target.className==='x')d.close()})})();</script></div>
 </div></header>
 <main id="glowna">
 <section class="nums" aria-label="Doświadczenie w liczbach"><div class="wrap grid3">
 <div class="num"><b>11 lat</b>pracy z danymi i liczbami</div>
 <div class="num"><b>50+</b>automatyzacji w jednym projekcie klienta</div>
-<div class="num"><b>ok. 4</b>terminy w tygodniu odzyskane dla każdego sprzedawcy u klienta</div>
+<div class="num"><b>ok. 4</b>miejsca w kalendarzu sprzedawcy wracają co tydzień – niepotwierdzone spotkania odwołują się same</div>
 </div></section>
 
 <section><div class="wrap"><p class="eye">Czy to brzmi znajomo?</p><h2>Firma się kręci, a Ty gasisz pożary.</h2>
